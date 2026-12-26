@@ -1,18 +1,18 @@
 <a href="https://scubalabs.pages.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/scubalabs/.github/main/profile/mission.png"><img src="https://raw.githubusercontent.com/scubalabs/.github/main/profile/mission.gif" width="1280" alt="Scuba Labs. We study how AI learns, decides, remembers, sees a screen, uses a computer and proves its work. Then we build."></picture></a>
 
-Scuba Labs is an independent AI lab. We study how models learn and decide, and how agents get work done. What we find goes into open source tools for the model you already have.
+Scuba Labs is an independent AI lab. We study how models learn and decide, and how agents get work done. What we find goes into open source.
 
 [**scubalabs.pages.dev**](https://scubalabs.pages.dev/)
 
 | We study how AI | Then we build |
 |:--|:--|
-| **decides.** | [**Scuba Decide**](https://github.com/scubamount/scuba-decide) gets a yes or a no from your own model, and asks you when the model is guessing. |
+| **decides.** | [**Scuba Decide**](https://github.com/scubamount/scuba-decide) gets a yes or a no from an AI model, and asks you when the model is guessing. |
 | **remembers.** | [**Agent Inflight**](https://github.com/scubamount/agent-inflight) keeps unfinished work in one local file, so the next coding session or agent picks up the same task. [Site](https://scubamount.github.io/agent-inflight/) |
-| **sees&nbsp;a&nbsp;screen.** | [**Scubadive**](https://github.com/scubamount/scubadive) lets your own AI model see your screen and use your mouse and keyboard. [Site](https://scubamount.github.io/scubadive/) |
+| **sees&nbsp;a&nbsp;screen.** | [**Scubadive**](https://github.com/scubamount/scubadive) lets an AI model see your screen and use your mouse and keyboard. [Site](https://scubamount.github.io/scubadive/) |
 | **uses&nbsp;a&nbsp;computer.** | [**Scuba OS**](https://github.com/scubamount/scuba-os) is a real Linux computer for your AI agent to work in, break and put back in milliseconds. [Site](https://scubaos.pages.dev/) |
 | **proves&nbsp;its&nbsp;work.** | [**Scuba Replay**](https://github.com/scubamount/scuba-replay) counts an agent’s fix only after a second agent replays its failing test. |
 
-**Bring your own model.** Every tool here that needs a language model takes yours. Everything here is open source.
+**Pick a model.** Every tool here that needs a language model works with the one you pick. Everything here is open source.
 
 ### More tools
 
