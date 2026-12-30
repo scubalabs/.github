@@ -1,4 +1,4 @@
-<a href="https://scubalabs.pages.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/scubalabs/.github/main/profile/mission.png"><img src="https://raw.githubusercontent.com/scubalabs/.github/main/profile/mission.gif" width="1280" alt="Scuba Labs. Independent research in AI and software security."></picture></a>
+<a href="https://scubalabs.pages.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/scubalabs/.github/main/profile/mission-22d89d5a9944.png"><img src="https://raw.githubusercontent.com/scubalabs/.github/main/profile/mission-7bd5e02aab5b.gif" width="1280" alt="Scuba Labs home"></picture></a>
 
 Scuba Labs is an independent lab working on AI and software security. We train models, study how they make decisions and analyze software vulnerabilities.
 
